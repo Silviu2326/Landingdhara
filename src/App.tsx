@@ -32,6 +32,7 @@ import {
   Menu,
   X
 } from 'lucide-react';
+import logoImage from './WhatsApp_Image_2025-08-15_at_13.59.22__1_-removebg-preview.png';
 
 function App() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -158,10 +159,11 @@ function App() {
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
-              <div className="w-10 h-10 rounded-xl flex items-center justify-center text-white font-bold text-xl" 
-                   style={{ backgroundColor: '#8CA48F' }}>
-                D
-              </div>
+              <img 
+                src={logoImage} 
+                alt="Dhara Logo" 
+                className="w-10 h-10 object-contain"
+              />
               <span className="text-2xl font-bold">Dhara</span>
             </div>
             
